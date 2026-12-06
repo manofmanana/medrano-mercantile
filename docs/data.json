@@ -1,7 +1,7 @@
 {
- "published": "2026-12-05T07:01+00:00",
- "refreshed": "2026-12-05T07:00:09.936417+00:00",
- "trained": "2026-12-05T07:01:07.657286+00:00",
+ "published": "2026-12-06T07:01+00:00",
+ "refreshed": "2026-12-06T07:00:08.389210+00:00",
+ "trained": "2026-12-06T07:01:08.681118+00:00",
  "sales": [
   {
    "item": "Retro IPod Speaker",
@@ -697,12 +697,12 @@
    "days": 7
   },
   {
-   "item": "HP LaserJet M209dw Printer",
+   "item": "Dell Inspiron 16 5630 i7 Laptop (Unit 1 of 5)",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
    "sold": "2026-11-12",
-   "price": 31.0,
-   "net_profit": 31.0,
+   "price": 216.0,
+   "net_profit": 216.0,
    "days": 9
   },
   {
@@ -715,12 +715,12 @@
    "days": 9
   },
   {
-   "item": "Dell Inspiron 16 5630 i7 Laptop (Unit 1 of 5)",
+   "item": "HP LaserJet M209dw Printer",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
    "sold": "2026-11-12",
-   "price": 216.0,
-   "net_profit": 216.0,
+   "price": 31.0,
+   "net_profit": 31.0,
    "days": 9
   },
   {
@@ -830,6 +830,15 @@
    "price": 50.0,
    "net_profit": 50.0,
    "days": 6
+  },
+  {
+   "item": "Rayban Meta Gen 2 Glasses",
+   "category": "Audio & Wearables",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-12-05",
+   "price": 200.0,
+   "net_profit": 200.0,
+   "days": 52
   }
  ],
  "inventory": [
@@ -850,7 +859,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 194,
+   "days": 195,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -861,7 +870,7 @@
    "status": "Listed",
    "asking": 120.0,
    "potential_profit": 120.0,
-   "days": 194,
+   "days": 195,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -872,7 +881,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 194,
+   "days": 195,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -883,18 +892,7 @@
    "status": "Listed",
    "asking": 150.0,
    "potential_profit": 150.0,
-   "days": 194,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "Appliance Testing Module",
-   "category": "Tools & Equipment",
-   "status": "Listed",
-   "asking": 10.0,
-   "potential_profit": 10.0,
-   "days": 194,
+   "days": 195,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -905,7 +903,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 194,
+   "days": 195,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -916,7 +914,7 @@
    "status": "Listed",
    "asking": 45.0,
    "potential_profit": 45.0,
-   "days": 194,
+   "days": 195,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -927,7 +925,18 @@
    "status": "Listed",
    "asking": 35.0,
    "potential_profit": 35.0,
-   "days": 194,
+   "days": 195,
+   "aging": "90+ days",
+   "aging_order": 4,
+   "is_stale": true
+  },
+  {
+   "item": "Appliance Testing Module",
+   "category": "Tools & Equipment",
+   "status": "Listed",
+   "asking": 10.0,
+   "potential_profit": 10.0,
+   "days": 195,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -938,7 +947,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 160,
+   "days": 161,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -949,7 +958,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 115,
+   "days": 116,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -960,7 +969,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 108,
+   "days": 109,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -971,7 +980,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 108,
+   "days": 109,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -982,7 +991,7 @@
    "status": "Listed",
    "asking": 250.0,
    "potential_profit": 250.0,
-   "days": 108,
+   "days": 109,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -993,7 +1002,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 101,
+   "days": 102,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1004,7 +1013,7 @@
    "status": "Listed",
    "asking": 25.0,
    "potential_profit": 25.0,
-   "days": 82,
+   "days": 83,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1015,7 +1024,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 82,
+   "days": 83,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1026,7 +1035,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 82,
+   "days": 83,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1037,7 +1046,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 82,
+   "days": 83,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1048,7 +1057,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 82,
+   "days": 83,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1059,7 +1068,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 82,
+   "days": 83,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1070,21 +1079,10 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 77,
+   "days": 78,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
-  },
-  {
-   "item": "Rayban Meta Gen 2 Glasses",
-   "category": "Audio & Wearables",
-   "status": "Listed",
-   "asking": 280.0,
-   "potential_profit": 280.0,
-   "days": 52,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
   },
   {
    "item": "New Android Phone",
@@ -1092,7 +1090,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 52,
+   "days": 53,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1103,7 +1101,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1114,7 +1112,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1125,7 +1123,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1136,7 +1134,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1147,7 +1145,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1158,7 +1156,7 @@
    "status": "Listed",
    "asking": 75.0,
    "potential_profit": 75.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1169,7 +1167,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1180,7 +1178,7 @@
    "status": "Listed",
    "asking": 300.0,
    "potential_profit": 300.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1191,7 +1189,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1202,7 +1200,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1213,7 +1211,7 @@
    "status": "Listed",
    "asking": 75.0,
    "potential_profit": 75.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1224,7 +1222,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1235,7 +1233,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1246,7 +1244,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1257,7 +1255,7 @@
    "status": "Listed",
    "asking": 15.0,
    "potential_profit": 15.0,
-   "days": 32,
+   "days": 33,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1272,7 +1270,7 @@
   {
    "category": "Audio & Wearables",
    "items": 7,
-   "sold": 5
+   "sold": 6
   },
   {
    "category": "Clothing & Shoes",
@@ -1366,34 +1364,34 @@
    "baseline": "every day equal",
    "baseline_score": 1.95,
    "model": "weekday pattern",
-   "model_score": 1.95,
+   "model_score": 1.94,
    "metric": "log loss, lower is better",
    "passes": false
   },
   {
    "question": "Days until it sells",
    "baseline": "overall median",
-   "baseline_score": 31.75,
+   "baseline_score": 31.95,
    "model": "Weibull model",
-   "model_score": 33.58,
+   "model_score": 33.09,
    "metric": "average error, days",
    "passes": false
   },
   {
    "question": "Sale price from category and name",
    "baseline": "global median",
-   "baseline_score": 62.93,
+   "baseline_score": 63.82,
    "model": "forest: category + name",
-   "model_score": 53.27,
+   "model_score": 53.85,
    "metric": "average error, dollars",
    "passes": true
   },
   {
    "question": "Sale price given asking price",
    "baseline": "asking x median ratio",
-   "baseline_score": 25.39,
+   "baseline_score": 25.98,
    "model": "ridge: asking + category",
-   "model_score": 21.71,
+   "model_score": 22.08,
    "metric": "average error, dollars",
    "passes": false
   },
@@ -1402,7 +1400,7 @@
    "baseline": "shuffled labels",
    "baseline_score": 0.51,
    "model": "Cox model",
-   "model_score": 0.64,
+   "model_score": 0.63,
    "metric": "C-index, higher is better",
    "passes": true
   }
@@ -1437,12 +1435,12 @@
    "median_days": 64.5
   },
   {
-   "category": "Other",
+   "category": "Audio & Wearables",
    "median_days": 84.5
   },
   {
-   "category": "Audio & Wearables",
-   "median_days": 86.5
+   "category": "Other",
+   "median_days": 84.5
   }
  ],
  "predictions": [
@@ -1450,175 +1448,175 @@
    "item": "NES Switch Joycons",
    "category": "Video Games & Consoles",
    "asking": 80.0,
-   "days": 82,
+   "days": 83,
    "chance": 0.52,
-   "basis": "history"
-  },
-  {
-   "item": "Bicycle Tires",
-   "category": "Bikes & Cycling",
-   "asking": 50.0,
-   "days": 77,
-   "chance": 0.42,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad mini (Unit 1 of 3)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 32,
-   "chance": 0.41,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad mini (Unit 2 of 3)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 32,
-   "chance": 0.41,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 1 of 4)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 32,
-   "chance": 0.41,
    "basis": "history"
   },
   {
    "item": "Apple iPad Air 2 (Unit 4 of 4)",
    "category": "Computers & Accessories",
    "asking": 80.0,
-   "days": 32,
-   "chance": 0.41,
+   "days": 33,
+   "chance": 0.44,
+   "basis": "history"
+  },
+  {
+   "item": "Apple iPad mini (Unit 1 of 3)",
+   "category": "Computers & Accessories",
+   "asking": 80.0,
+   "days": 33,
+   "chance": 0.44,
+   "basis": "history"
+  },
+  {
+   "item": "Apple iPad mini (Unit 2 of 3)",
+   "category": "Computers & Accessories",
+   "asking": 80.0,
+   "days": 33,
+   "chance": 0.44,
    "basis": "history"
   },
   {
    "item": "Apple iPad mini (Unit 3 of 3)",
    "category": "Computers & Accessories",
    "asking": 80.0,
-   "days": 32,
-   "chance": 0.41,
+   "days": 33,
+   "chance": 0.44,
    "basis": "history"
   },
   {
-   "item": "Apple iPad Air 2 (Unit 2 of 4)",
+   "item": "Apple iPad Air 2 (Unit 1 of 4)",
    "category": "Computers & Accessories",
    "asking": 80.0,
-   "days": 32,
-   "chance": 0.41,
+   "days": 33,
+   "chance": 0.44,
    "basis": "history"
   },
   {
    "item": "Apple iPad Air 2 (Unit 3 of 4)",
    "category": "Computers & Accessories",
    "asking": 80.0,
-   "days": 32,
-   "chance": 0.41,
+   "days": 33,
+   "chance": 0.44,
    "basis": "history"
   },
   {
-   "item": "Ray-Ban Silver Metal Prescription Glasses",
-   "category": "Accessories",
-   "asking": 100.0,
-   "days": 115,
-   "chance": 0.4,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "Samsung Galaxy Tablet (Unit 2 of 2)",
+   "item": "Apple iPad Air 2 (Unit 2 of 4)",
    "category": "Computers & Accessories",
-   "asking": 75.0,
-   "days": 32,
-   "chance": 0.4,
+   "asking": 80.0,
+   "days": 33,
+   "chance": 0.44,
    "basis": "history"
   },
   {
    "item": "Samsung Galaxy Tablet (Unit 1 of 2)",
    "category": "Computers & Accessories",
    "asking": 75.0,
-   "days": 32,
-   "chance": 0.4,
+   "days": 33,
+   "chance": 0.43,
    "basis": "history"
+  },
+  {
+   "item": "Samsung Galaxy Tablet (Unit 2 of 2)",
+   "category": "Computers & Accessories",
+   "asking": 75.0,
+   "days": 33,
+   "chance": 0.43,
+   "basis": "history"
+  },
+  {
+   "item": "Bicycle Tires",
+   "category": "Bikes & Cycling",
+   "asking": 50.0,
+   "days": 78,
+   "chance": 0.42,
+   "basis": "history"
+  },
+  {
+   "item": "Ray-Ban Silver Metal Prescription Glasses",
+   "category": "Accessories",
+   "asking": 100.0,
+   "days": 116,
+   "chance": 0.4,
+   "basis": "extrapolated"
   },
   {
    "item": "AOC Monitor with Cables",
    "category": "Computers & Accessories",
    "asking": 50.0,
-   "days": 32,
-   "chance": 0.37,
+   "days": 33,
+   "chance": 0.4,
    "basis": "history"
   },
   {
    "item": "Apple Magic Keyboard",
    "category": "Computers & Accessories",
    "asking": 35.0,
-   "days": 31,
-   "chance": 0.37,
+   "days": 32,
+   "chance": 0.36,
+   "basis": "history"
+  },
+  {
+   "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
+   "category": "Sports & Fitness",
+   "asking": 30.0,
+   "days": 102,
+   "chance": 0.34,
    "basis": "history"
   },
   {
    "item": "Small Table",
    "category": "Furniture",
    "asking": 40.0,
-   "days": 82,
+   "days": 83,
    "chance": 0.34,
-   "basis": "history"
-  },
-  {
-   "item": "Marc Jacobs Perfume",
-   "category": "Beauty & Fragrance",
-   "asking": 100.0,
-   "days": 108,
-   "chance": 0.32,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
-   "category": "Sports & Fitness",
-   "asking": 30.0,
-   "days": 101,
-   "chance": 0.32,
-   "basis": "history"
-  },
-  {
-   "item": "Rayban Meta Gen 2 Glasses",
-   "category": "Audio & Wearables",
-   "asking": 280.0,
-   "days": 52,
-   "chance": 0.31,
    "basis": "history"
   },
   {
    "item": "Govee Outdoor Lights",
    "category": "Home & Garden",
    "asking": 300.0,
-   "days": 32,
-   "chance": 0.31,
+   "days": 33,
+   "chance": 0.33,
    "basis": "history"
+  },
+  {
+   "item": "Marc Jacobs Perfume",
+   "category": "Beauty & Fragrance",
+   "asking": 100.0,
+   "days": 109,
+   "chance": 0.32,
+   "basis": "extrapolated"
   },
   {
    "item": "Mini Bike Pump",
    "category": "Bikes & Cycling",
    "asking": 50.0,
-   "days": 32,
-   "chance": 0.3,
+   "days": 33,
+   "chance": 0.32,
    "basis": "history"
   },
   {
    "item": "NETGEAR ProSAFE GS105 Gigabit Switch",
    "category": "Computers & Accessories",
    "asking": 15.0,
-   "days": 32,
-   "chance": 0.29,
+   "days": 33,
+   "chance": 0.31,
    "basis": "history"
+  },
+  {
+   "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
+   "category": "Audio & Wearables",
+   "asking": 120.0,
+   "days": 195,
+   "chance": 0.29,
+   "basis": "extrapolated"
   },
   {
    "item": "Happy Face Jar",
    "category": "Home & Garden",
    "asking": 30.0,
-   "days": 82,
+   "days": 83,
    "chance": 0.28,
    "basis": "history"
   },
@@ -1626,7 +1624,7 @@
    "item": "Fjallraven Kanken Mini Backpack Olive Green",
    "category": "Bags & Luggage",
    "asking": 40.0,
-   "days": 194,
+   "days": 195,
    "chance": 0.27,
    "basis": "extrapolated"
   },
@@ -1634,7 +1632,7 @@
    "item": "Carhartt fanny pack",
    "category": "Bags & Luggage",
    "asking": 40.0,
-   "days": 160,
+   "days": 161,
    "chance": 0.27,
    "basis": "extrapolated"
   },
@@ -1642,23 +1640,15 @@
    "item": "K18 Leave In",
    "category": "Beauty & Fragrance",
    "asking": 50.0,
-   "days": 108,
+   "days": 109,
    "chance": 0.27,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
-   "category": "Audio & Wearables",
-   "asking": 120.0,
-   "days": 194,
-   "chance": 0.25,
    "basis": "extrapolated"
   },
   {
    "item": "Kids Toys Games & Book Bundle UNO Sonic Hedgehog Plush",
    "category": "Toys & Collectibles",
    "asking": 35.0,
-   "days": 194,
+   "days": 195,
    "chance": 0.25,
    "basis": "extrapolated"
   },
@@ -1666,7 +1656,7 @@
    "item": "Clothes Lot",
    "category": "Clothing & Shoes",
    "asking": 100.0,
-   "days": 82,
+   "days": 83,
    "chance": 0.22,
    "basis": "history"
   },
@@ -1674,23 +1664,23 @@
    "item": "Honda Car Radio",
    "category": "Vehicles",
    "asking": 40.0,
-   "days": 32,
-   "chance": 0.2,
+   "days": 33,
+   "chance": 0.21,
    "basis": "history"
   },
   {
    "item": "Appliance Testing Module",
    "category": "Tools & Equipment",
    "asking": 10.0,
-   "days": 194,
-   "chance": 0.19,
+   "days": 195,
+   "chance": 0.18,
    "basis": "extrapolated"
   },
   {
    "item": "Samsung S21 Ultra Phone",
    "category": "Phones & Accessories",
    "asking": 250.0,
-   "days": 108,
+   "days": 109,
    "chance": 0.18,
    "basis": "extrapolated"
   },
@@ -1698,7 +1688,7 @@
    "item": "Goomba Hat",
    "category": "Clothing & Shoes",
    "asking": 40.0,
-   "days": 82,
+   "days": 83,
    "chance": 0.18,
    "basis": "history"
   },
@@ -1706,7 +1696,7 @@
    "item": "Unlocked iPhone 7 Plus",
    "category": "Phones & Accessories",
    "asking": 150.0,
-   "days": 194,
+   "days": 195,
    "chance": 0.16,
    "basis": "extrapolated"
   },
@@ -1714,7 +1704,7 @@
    "item": "Clarks Men's Shoes",
    "category": "Clothing & Shoes",
    "asking": 25.0,
-   "days": 82,
+   "days": 83,
    "chance": 0.16,
    "basis": "history"
   },
@@ -1722,7 +1712,7 @@
    "item": "ASICS Gel Nimbus Mens Running Shoes Navy Size 7.5",
    "category": "Clothing & Shoes",
    "asking": 45.0,
-   "days": 194,
+   "days": 195,
    "chance": 0.14,
    "basis": "extrapolated"
   },
@@ -1730,15 +1720,15 @@
    "item": "ASICS Womens Running Shoes Gray Pink",
    "category": "Clothing & Shoes",
    "asking": 40.0,
-   "days": 194,
+   "days": 195,
    "chance": 0.14,
    "basis": "extrapolated"
   },
   {
-   "item": "New Android Phone",
-   "category": "Phones & Accessories",
+   "item": "Halloween Costumes",
+   "category": "Clothing & Shoes",
    "asking": 50.0,
-   "days": 52,
+   "days": 33,
    "chance": 0.13,
    "basis": "history"
   },
@@ -1746,16 +1736,16 @@
    "item": "3 in 1 magnetic charger",
    "category": "Phones & Accessories",
    "asking": 50.0,
-   "days": 194,
+   "days": 195,
    "chance": 0.12,
    "basis": "extrapolated"
   },
   {
-   "item": "Halloween Costumes",
-   "category": "Clothing & Shoes",
+   "item": "New Android Phone",
+   "category": "Phones & Accessories",
    "asking": 50.0,
-   "days": 32,
-   "chance": 0.12,
+   "days": 53,
+   "chance": 0.11,
    "basis": "history"
   }
  ]
