@@ -1,7 +1,7 @@
 {
- "published": "2026-12-19T07:01+00:00",
- "refreshed": "2026-12-19T07:00:07.623969+00:00",
- "trained": "2026-12-19T07:01:04.339434+00:00",
+ "published": "2026-12-20T07:01+00:00",
+ "refreshed": "2026-12-20T07:00:07.919853+00:00",
+ "trained": "2026-12-20T07:01:04.880937+00:00",
  "sales": [
   {
    "item": "Retro IPod Speaker",
@@ -859,7 +859,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 208,
+   "days": 209,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -870,7 +870,7 @@
    "status": "Listed",
    "asking": 120.0,
    "potential_profit": 120.0,
-   "days": 208,
+   "days": 209,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -881,7 +881,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 208,
+   "days": 209,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -892,7 +892,7 @@
    "status": "Listed",
    "asking": 150.0,
    "potential_profit": 150.0,
-   "days": 208,
+   "days": 209,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -903,7 +903,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 208,
+   "days": 209,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -914,7 +914,7 @@
    "status": "Listed",
    "asking": 45.0,
    "potential_profit": 45.0,
-   "days": 208,
+   "days": 209,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -925,7 +925,7 @@
    "status": "Listed",
    "asking": 35.0,
    "potential_profit": 35.0,
-   "days": 208,
+   "days": 209,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -936,7 +936,7 @@
    "status": "Listed",
    "asking": 10.0,
    "potential_profit": 10.0,
-   "days": 208,
+   "days": 209,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -947,7 +947,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 174,
+   "days": 175,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -958,7 +958,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 129,
+   "days": 130,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -969,7 +969,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 122,
+   "days": 123,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -980,7 +980,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 122,
+   "days": 123,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -991,7 +991,7 @@
    "status": "Listed",
    "asking": 250.0,
    "potential_profit": 250.0,
-   "days": 122,
+   "days": 123,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1002,7 +1002,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 115,
+   "days": 116,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1013,7 +1013,7 @@
    "status": "Listed",
    "asking": 25.0,
    "potential_profit": 25.0,
-   "days": 96,
+   "days": 97,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1024,7 +1024,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 96,
+   "days": 97,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1035,7 +1035,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 96,
+   "days": 97,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1046,7 +1046,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 96,
+   "days": 97,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1057,7 +1057,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 96,
+   "days": 97,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1068,7 +1068,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 96,
+   "days": 97,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1079,7 +1079,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 91,
+   "days": 92,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1090,7 +1090,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 66,
+   "days": 67,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1101,7 +1101,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1112,7 +1112,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1123,7 +1123,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1134,7 +1134,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1145,7 +1145,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1156,7 +1156,7 @@
    "status": "Listed",
    "asking": 75.0,
    "potential_profit": 75.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1167,7 +1167,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1178,7 +1178,7 @@
    "status": "Listed",
    "asking": 300.0,
    "potential_profit": 300.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1189,7 +1189,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1200,7 +1200,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1211,7 +1211,7 @@
    "status": "Listed",
    "asking": 75.0,
    "potential_profit": 75.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1222,7 +1222,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1233,7 +1233,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1244,7 +1244,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1255,7 +1255,7 @@
    "status": "Listed",
    "asking": 15.0,
    "potential_profit": 15.0,
-   "days": 46,
+   "days": 47,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1373,7 +1373,7 @@
    "baseline": "overall median",
    "baseline_score": 33.72,
    "model": "Weibull model",
-   "model_score": 34.53,
+   "model_score": 34.64,
    "metric": "average error, days",
    "passes": false
   },
@@ -1400,7 +1400,7 @@
    "baseline": "shuffled labels",
    "baseline_score": 0.51,
    "model": "Cox model",
-   "model_score": 0.62,
+   "model_score": 0.63,
    "metric": "C-index, higher is better",
    "passes": true
   }
@@ -1445,42 +1445,66 @@
  ],
  "predictions": [
   {
-   "item": "Samsung Galaxy Tablet (Unit 2 of 2)",
+   "item": "Apple iPad Air 2 (Unit 2 of 4)",
    "category": "Computers & Accessories",
-   "asking": 75.0,
-   "days": 46,
-   "chance": 0.51,
+   "asking": 80.0,
+   "days": 47,
+   "chance": 0.52,
+   "basis": "history"
+  },
+  {
+   "item": "Apple iPad Air 2 (Unit 3 of 4)",
+   "category": "Computers & Accessories",
+   "asking": 80.0,
+   "days": 47,
+   "chance": 0.52,
    "basis": "history"
   },
   {
    "item": "Apple iPad Air 2 (Unit 4 of 4)",
    "category": "Computers & Accessories",
    "asking": 80.0,
-   "days": 46,
-   "chance": 0.51,
+   "days": 47,
+   "chance": 0.52,
    "basis": "history"
   },
   {
    "item": "Apple iPad mini (Unit 1 of 3)",
    "category": "Computers & Accessories",
    "asking": 80.0,
-   "days": 46,
-   "chance": 0.51,
+   "days": 47,
+   "chance": 0.52,
    "basis": "history"
   },
   {
    "item": "Apple iPad mini (Unit 2 of 3)",
    "category": "Computers & Accessories",
    "asking": 80.0,
-   "days": 46,
-   "chance": 0.51,
+   "days": 47,
+   "chance": 0.52,
    "basis": "history"
   },
   {
    "item": "Apple iPad mini (Unit 3 of 3)",
    "category": "Computers & Accessories",
    "asking": 80.0,
-   "days": 46,
+   "days": 47,
+   "chance": 0.52,
+   "basis": "history"
+  },
+  {
+   "item": "Apple iPad Air 2 (Unit 1 of 4)",
+   "category": "Computers & Accessories",
+   "asking": 80.0,
+   "days": 47,
+   "chance": 0.52,
+   "basis": "history"
+  },
+  {
+   "item": "Samsung Galaxy Tablet (Unit 2 of 2)",
+   "category": "Computers & Accessories",
+   "asking": 75.0,
+   "days": 47,
    "chance": 0.51,
    "basis": "history"
   },
@@ -1488,31 +1512,7 @@
    "item": "Samsung Galaxy Tablet (Unit 1 of 2)",
    "category": "Computers & Accessories",
    "asking": 75.0,
-   "days": 46,
-   "chance": 0.51,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 3 of 4)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 46,
-   "chance": 0.51,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 2 of 4)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 46,
-   "chance": 0.51,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 1 of 4)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 46,
+   "days": 47,
    "chance": 0.51,
    "basis": "history"
   },
@@ -1520,7 +1520,7 @@
    "item": "AOC Monitor with Cables",
    "category": "Computers & Accessories",
    "asking": 50.0,
-   "days": 46,
+   "days": 47,
    "chance": 0.47,
    "basis": "history"
   },
@@ -1528,7 +1528,7 @@
    "item": "Apple Magic Keyboard",
    "category": "Computers & Accessories",
    "asking": 35.0,
-   "days": 45,
+   "days": 46,
    "chance": 0.44,
    "basis": "history"
   },
@@ -1536,7 +1536,7 @@
    "item": "Govee Outdoor Lights",
    "category": "Home & Garden",
    "asking": 300.0,
-   "days": 46,
+   "days": 47,
    "chance": 0.43,
    "basis": "history"
   },
@@ -1544,15 +1544,15 @@
    "item": "Mini Bike Pump",
    "category": "Bikes & Cycling",
    "asking": 50.0,
-   "days": 46,
-   "chance": 0.39,
+   "days": 47,
+   "chance": 0.4,
    "basis": "history"
   },
   {
    "item": "NETGEAR ProSAFE GS105 Gigabit Switch",
    "category": "Computers & Accessories",
    "asking": 15.0,
-   "days": 46,
+   "days": 47,
    "chance": 0.38,
    "basis": "history"
   },
@@ -1560,7 +1560,7 @@
    "item": "Ray-Ban Silver Metal Prescription Glasses",
    "category": "Accessories",
    "asking": 100.0,
-   "days": 129,
+   "days": 130,
    "chance": 0.35,
    "basis": "extrapolated"
   },
@@ -1568,15 +1568,15 @@
    "item": "NES Switch Joycons",
    "category": "Video Games & Consoles",
    "asking": 80.0,
-   "days": 96,
-   "chance": 0.29,
+   "days": 97,
+   "chance": 0.31,
    "basis": "history"
   },
   {
    "item": "Marc Jacobs Perfume",
    "category": "Beauty & Fragrance",
    "asking": 100.0,
-   "days": 122,
+   "days": 123,
    "chance": 0.28,
    "basis": "extrapolated"
   },
@@ -1584,7 +1584,7 @@
    "item": "Honda Car Radio",
    "category": "Vehicles",
    "asking": 40.0,
-   "days": 46,
+   "days": 47,
    "chance": 0.28,
    "basis": "history"
   },
@@ -1592,7 +1592,7 @@
    "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
    "category": "Audio & Wearables",
    "asking": 120.0,
-   "days": 208,
+   "days": 209,
    "chance": 0.26,
    "basis": "extrapolated"
   },
@@ -1600,7 +1600,7 @@
    "item": "Fjallraven Kanken Mini Backpack Olive Green",
    "category": "Bags & Luggage",
    "asking": 40.0,
-   "days": 208,
+   "days": 209,
    "chance": 0.24,
    "basis": "extrapolated"
   },
@@ -1608,7 +1608,7 @@
    "item": "Carhartt fanny pack",
    "category": "Bags & Luggage",
    "asking": 40.0,
-   "days": 174,
+   "days": 175,
    "chance": 0.24,
    "basis": "extrapolated"
   },
@@ -1616,7 +1616,7 @@
    "item": "K18 Leave In",
    "category": "Beauty & Fragrance",
    "asking": 50.0,
-   "days": 122,
+   "days": 123,
    "chance": 0.24,
    "basis": "extrapolated"
   },
@@ -1624,7 +1624,7 @@
    "item": "Kids Toys Games & Book Bundle UNO Sonic Hedgehog Plush",
    "category": "Toys & Collectibles",
    "asking": 35.0,
-   "days": 208,
+   "days": 209,
    "chance": 0.22,
    "basis": "extrapolated"
   },
@@ -1632,15 +1632,15 @@
    "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
    "category": "Sports & Fitness",
    "asking": 30.0,
-   "days": 115,
-   "chance": 0.22,
+   "days": 116,
+   "chance": 0.21,
    "basis": "extrapolated"
   },
   {
    "item": "Bicycle Tires",
    "category": "Bikes & Cycling",
    "asking": 50.0,
-   "days": 91,
+   "days": 92,
    "chance": 0.21,
    "basis": "history"
   },
@@ -1648,15 +1648,15 @@
    "item": "Small Table",
    "category": "Furniture",
    "asking": 40.0,
-   "days": 96,
-   "chance": 0.18,
+   "days": 97,
+   "chance": 0.2,
    "basis": "history"
   },
   {
-   "item": "New Android Phone",
-   "category": "Phones & Accessories",
-   "asking": 50.0,
-   "days": 66,
+   "item": "Happy Face Jar",
+   "category": "Home & Garden",
+   "asking": 30.0,
+   "days": 97,
    "chance": 0.17,
    "basis": "history"
   },
@@ -1664,7 +1664,7 @@
    "item": "Halloween Costumes",
    "category": "Clothing & Shoes",
    "asking": 50.0,
-   "days": 46,
+   "days": 47,
    "chance": 0.17,
    "basis": "history"
   },
@@ -1672,7 +1672,7 @@
    "item": "Appliance Testing Module",
    "category": "Tools & Equipment",
    "asking": 10.0,
-   "days": 208,
+   "days": 209,
    "chance": 0.16,
    "basis": "extrapolated"
   },
@@ -1680,15 +1680,15 @@
    "item": "Samsung S21 Ultra Phone",
    "category": "Phones & Accessories",
    "asking": 250.0,
-   "days": 122,
+   "days": 123,
    "chance": 0.16,
    "basis": "extrapolated"
   },
   {
-   "item": "Happy Face Jar",
-   "category": "Home & Garden",
-   "asking": 30.0,
-   "days": 96,
+   "item": "New Android Phone",
+   "category": "Phones & Accessories",
+   "asking": 50.0,
+   "days": 67,
    "chance": 0.15,
    "basis": "history"
   },
@@ -1696,7 +1696,7 @@
    "item": "Unlocked iPhone 7 Plus",
    "category": "Phones & Accessories",
    "asking": 150.0,
-   "days": 208,
+   "days": 209,
    "chance": 0.14,
    "basis": "extrapolated"
   },
@@ -1704,7 +1704,7 @@
    "item": "ASICS Gel Nimbus Mens Running Shoes Navy Size 7.5",
    "category": "Clothing & Shoes",
    "asking": 45.0,
-   "days": 208,
+   "days": 209,
    "chance": 0.13,
    "basis": "extrapolated"
   },
@@ -1712,40 +1712,40 @@
    "item": "ASICS Womens Running Shoes Gray Pink",
    "category": "Clothing & Shoes",
    "asking": 40.0,
-   "days": 208,
+   "days": 209,
    "chance": 0.12,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "3 in 1 magnetic charger",
-   "category": "Phones & Accessories",
-   "asking": 50.0,
-   "days": 208,
-   "chance": 0.11,
    "basis": "extrapolated"
   },
   {
    "item": "Clothes Lot",
    "category": "Clothing & Shoes",
    "asking": 100.0,
-   "days": 96,
-   "chance": 0.11,
+   "days": 97,
+   "chance": 0.12,
    "basis": "history"
+  },
+  {
+   "item": "3 in 1 magnetic charger",
+   "category": "Phones & Accessories",
+   "asking": 50.0,
+   "days": 209,
+   "chance": 0.1,
+   "basis": "extrapolated"
   },
   {
    "item": "Goomba Hat",
    "category": "Clothing & Shoes",
    "asking": 40.0,
-   "days": 96,
-   "chance": 0.09,
+   "days": 97,
+   "chance": 0.1,
    "basis": "history"
   },
   {
    "item": "Clarks Men's Shoes",
    "category": "Clothing & Shoes",
    "asking": 25.0,
-   "days": 96,
-   "chance": 0.08,
+   "days": 97,
+   "chance": 0.09,
    "basis": "history"
   }
  ]
