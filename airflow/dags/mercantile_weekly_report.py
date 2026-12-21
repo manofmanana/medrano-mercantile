@@ -6,15 +6,17 @@ Set on the Airflow host, never in this repo:
   connection gmail_smtp     host smtp.gmail.com, port 587, login = Gmail address, password = Gmail app password
   variable weekly_report_to where to send it
 """
+
 import html
 import smtplib
 from datetime import datetime, timedelta
 from email.message import EmailMessage
 
-from airflow import DAG
 from airflow.hooks.base import BaseHook
 from airflow.models import Variable
 from airflow.operators.python import PythonOperator
+
+from airflow import DAG
 
 WEEK = """
 select count(*) filter (where sold_date > current_date - 7),
@@ -50,10 +52,20 @@ def money(value):
 
 
 def table(headers, rows):
-    head = "".join(f'<th style="text-align:left;padding:4px 10px 4px 0;border-bottom:1px solid #ddd">{h}</th>'
-                   for h in headers)
-    body = "".join("<tr>" + "".join(f'<td style="padding:4px 10px 4px 0;border-bottom:1px solid #eee">'
-                                    f"{html.escape(str(c))}</td>" for c in row) + "</tr>" for row in rows)
+    head = "".join(
+        f'<th style="text-align:left;padding:4px 10px 4px 0;border-bottom:1px solid #ddd">{h}</th>'
+        for h in headers
+    )
+    body = "".join(
+        "<tr>"
+        + "".join(
+            f'<td style="padding:4px 10px 4px 0;border-bottom:1px solid #eee">'
+            f"{html.escape(str(c))}</td>"
+            for c in row
+        )
+        + "</tr>"
+        for row in rows
+    )
     return f'<table style="border-collapse:collapse;font-size:14px">{head and "<tr>" + head + "</tr>"}{body}</table>'
 
 
@@ -61,8 +73,18 @@ def build_and_send():
     import psycopg2
 
     c = BaseHook.get_connection("mercantile_ro")
-    with psycopg2.connect(host=c.host, port=c.port or 5432, dbname=c.schema, user=c.login, password=c.password,
-                          options="-c default_transaction_read_only=on") as conn, conn.cursor() as cur:
+    with (
+        psycopg2.connect(
+            host=c.host,
+            port=c.port or 5432,
+            dbname=c.schema,
+            user=c.login,
+            password=c.password,
+            options="-c default_transaction_read_only=on",
+        ) as conn,
+        conn.cursor() as cur,
+    ):
+
         def one(sql):
             cur.execute(sql)
             return cur.fetchone()
@@ -81,45 +103,70 @@ def build_and_send():
         last_train = cur.fetchone()[0]
 
     per_hour = year_profit / year_hours if year_hours else None
-    hours_note = ("all logged" if logged_hours and logged_hours == year_hours
-                  else "estimated" if not logged_hours else f"{logged_hours:.0f} logged, the rest estimated")
-    change = "" if not prev_rev else f" ({(week_rev - prev_rev) / prev_rev:+.0%} vs the week before)"
+    hours_note = (
+        "all logged"
+        if logged_hours and logged_hours == year_hours
+        else "estimated"
+        if not logged_hours
+        else f"{logged_hours:.0f} logged, the rest estimated"
+    )
+    change = (
+        "" if not prev_rev else f" ({(week_rev - prev_rev) / prev_rev:+.0%} vs the week before)"
+    )
 
     parts = [
         '<div style="font-family:system-ui,sans-serif;color:#2e353b;max-width:760px">',
-        "<h2 style='margin:0 0 8px'>Medrano Mercantile, week ending "
-        f"{datetime.now():%b %d}</h2>",
+        f"<h2 style='margin:0 0 8px'>Medrano Mercantile, week ending {datetime.now():%b %d}</h2>",
         f"<p><b>Last 7 days:</b> {sold_n} sold for {money(week_rev)}{change}, {money(week_profit)} profit.</p>",
         f"<p><b>This year:</b> {money(year_rev)} revenue, {money(year_profit)} profit, {year_hours:.0f} hours "
         f"({hours_note}), so <b>{money(per_hour)} per hour</b>.</p>",
         f"<p><b>On hand:</b> {open_items} items listed at {money(open_value)}, {stale} of them 60+ days old.</p>",
     ]
     if sold:
-        parts += ["<h3>Sold this week</h3>",
-                  table(["Item", "Price", "Platform", "Date"],
-                        [(n, money(p), pl, f"{d:%a %b %d}") for n, p, pl, d in sold])]
+        parts += [
+            "<h3>Sold this week</h3>",
+            table(
+                ["Item", "Price", "Platform", "Date"],
+                [(n, money(p), pl, f"{d:%a %b %d}") for n, p, pl, d in sold],
+            ),
+        ]
     if reprice:
-        parts += [f"<h3>Do this week ({len(reprice)} items)</h3>",
-                  table(["Action", "SKU", "Item", "Asking", "New price", "Why"],
-                        [(a, s, n, money(ap), money(sp) if sp is not None else "", r)
-                         for a, s, n, ap, sp, r in reprice])]
+        parts += [
+            f"<h3>Do this week ({len(reprice)} items)</h3>",
+            table(
+                ["Action", "SKU", "Item", "Asking", "New price", "Why"],
+                [
+                    (a, s, n, money(ap), money(sp) if sp is not None else "", r)
+                    for a, s, n, ap, sp, r in reprice
+                ],
+            ),
+        ]
     if hauls:
-        parts += ["<h3>Recent hauls</h3>",
-                  table(["Haul", "Sold", "Revenue", "Hours", "Per hour"],
-                        [(h, f"{s}/{i}", money(r), f"{hr:.1f}", money(ph)) for h, s, i, r, hr, ph in hauls])]
-    parts += [f"<p style='color:#696e7b;font-size:12px'>Data refreshed {refreshed:%b %d %H:%M} UTC. "
-              f"Models last trained {last_train:%b %d %H:%M} UTC.</p>" if last_train else
-              f"<p style='color:#696e7b;font-size:12px'>Data refreshed {refreshed:%b %d %H:%M} UTC.</p>",
-              "</div>"]
+        parts += [
+            "<h3>Recent hauls</h3>",
+            table(
+                ["Haul", "Sold", "Revenue", "Hours", "Per hour"],
+                [(h, f"{s}/{i}", money(r), f"{hr:.1f}", money(ph)) for h, s, i, r, hr, ph in hauls],
+            ),
+        ]
+    parts += [
+        f"<p style='color:#696e7b;font-size:12px'>Data refreshed {refreshed:%b %d %H:%M} UTC. "
+        f"Models last trained {last_train:%b %d %H:%M} UTC.</p>"
+        if last_train
+        else f"<p style='color:#696e7b;font-size:12px'>Data refreshed {refreshed:%b %d %H:%M} UTC.</p>",
+        "</div>",
+    ]
 
     message = EmailMessage()
     smtp = BaseHook.get_connection("gmail_smtp")
     message["From"] = f"Medrano Mercantile <{smtp.login}>"
     message["To"] = Variable.get("weekly_report_to")
     message["Subject"] = f"Weekly: {money(week_rev)} sold, {len(reprice)} items to reprice"
-    message.set_content(f"{sold_n} sold for {money(week_rev)} in the last 7 days. "
-                        f"This year {money(year_profit)} profit over {year_hours:.0f} hours. "
-                        "Open the HTML version for the reprice list.")
+    message.set_content(
+        f"{sold_n} sold for {money(week_rev)} in the last 7 days. "
+        f"This year {money(year_profit)} profit over {year_hours:.0f} hours. "
+        "Open the HTML version for the reprice list."
+    )
     message.add_alternative("".join(parts), subtype="html")
     with smtplib.SMTP(smtp.host, smtp.port or 587, timeout=30) as server:
         server.starttls()

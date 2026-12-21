@@ -2,10 +2,12 @@
 
 The Airflow host holds an SSH key that can only run these two named actions on the data lab host.
 """
+
 from datetime import datetime, timedelta
 
-from airflow import DAG
 from airflow.operators.bash import BashOperator
+
+from airflow import DAG
 
 KEY = "/opt/airflow/dags/.ml_ssh/id_ed25519"
 SSH = (

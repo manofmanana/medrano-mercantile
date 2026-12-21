@@ -3,10 +3,11 @@
 
 Consignors, payouts, buyers, notes and SKUs are never selected, so they can't reach the page.
 """
+
 import json
 import os
 import sys
-from datetime import date, datetime, timezone
+from datetime import UTC, date, datetime
 from decimal import Decimal
 
 import psycopg
@@ -48,22 +49,32 @@ def plain(value):
 def rows(cur, sql):
     cur.execute(sql)
     names = [c.name for c in cur.description]
-    return [{n: plain(v) for n, v in zip(names, row)} for row in cur.fetchall()]
+    return [{n: plain(v) for n, v in zip(names, row, strict=True)} for row in cur.fetchall()]
 
 
 def build():
-    with psycopg.connect(
-        host=os.environ["ML_PG_HOST"], dbname=os.environ["ML_PG_DB"],
-        user=os.environ["ML_PG_USER"], password=os.environ["ML_PG_PASSWORD"],
-        options="-c default_transaction_read_only=on",
-    ) as conn, conn.cursor() as cur:
+    with (
+        psycopg.connect(
+            host=os.environ["ML_PG_HOST"],
+            dbname=os.environ["ML_PG_DB"],
+            user=os.environ["ML_PG_USER"],
+            password=os.environ["ML_PG_PASSWORD"],
+            options="-c default_transaction_read_only=on",
+        ) as conn,
+        conn.cursor() as cur,
+    ):
         refreshed = cur.execute(REFRESHED).fetchone()[0]
         trained = cur.execute(TRAINED).fetchone()[0]
         return {
-            "published": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-            "refreshed": plain(refreshed), "trained": plain(trained),
-            "sales": rows(cur, SALES), "inventory": rows(cur, INVENTORY), "category_items": rows(cur, CATEGORY_ITEMS),
-            "scorecard": rows(cur, SCORECARD), "median_days": rows(cur, SPEED), "predictions": rows(cur, PREDICTIONS),
+            "published": datetime.now(UTC).isoformat(timespec="minutes"),
+            "refreshed": plain(refreshed),
+            "trained": plain(trained),
+            "sales": rows(cur, SALES),
+            "inventory": rows(cur, INVENTORY),
+            "category_items": rows(cur, CATEGORY_ITEMS),
+            "scorecard": rows(cur, SCORECARD),
+            "median_days": rows(cur, SPEED),
+            "predictions": rows(cur, PREDICTIONS),
         }
 
 
