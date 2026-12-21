@@ -7,5 +7,5 @@ scipy==1.18.1
 lifelines==0.30.3
 psycopg[binary]==3.3.10
 matplotlib==3.11.2
-boto3==1.45.3
+boto3==1.45.4
 skops==0.16.0
