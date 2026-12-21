@@ -1,7 +1,7 @@
 {
- "published": "2026-12-20T07:01+00:00",
- "refreshed": "2026-12-20T07:00:07.919853+00:00",
- "trained": "2026-12-20T07:01:04.880937+00:00",
+ "published": "2026-12-21T07:01+00:00",
+ "refreshed": "2026-12-21T07:00:07.538744+00:00",
+ "trained": "2026-12-21T07:01:04.043147+00:00",
  "sales": [
   {
    "item": "Retro IPod Speaker",
@@ -562,15 +562,6 @@
    "days": 0
   },
   {
-   "item": "Depop Lot Various",
-   "category": "Clothing & Shoes",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-09-16",
-   "price": 110.0,
-   "net_profit": 110.0,
-   "days": null
-  },
-  {
    "item": "New mouse and keyboard",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
@@ -580,6 +571,15 @@
    "days": 114
   },
   {
+   "item": "Depop Lot Various",
+   "category": "Clothing & Shoes",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-09-16",
+   "price": 110.0,
+   "net_profit": 110.0,
+   "days": null
+  },
+  {
    "item": "Bike Wheelset",
    "category": "Bikes & Cycling",
    "platform": "Facebook Marketplace",
@@ -587,6 +587,15 @@
    "price": 40.0,
    "net_profit": 40.0,
    "days": 0
+  },
+  {
+   "item": "Amazon Kindle Keyboard E-Reader with Case \u2013 Older Model",
+   "category": "Computers & Accessories",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-09-19",
+   "price": 2.0,
+   "net_profit": 2.0,
+   "days": 24
   },
   {
    "item": "Shimano drivetrain and brakes bundle",
@@ -605,15 +614,6 @@
    "price": 25.0,
    "net_profit": 25.0,
    "days": 38
-  },
-  {
-   "item": "Amazon Kindle Keyboard E-Reader with Case \u2013 Older Model",
-   "category": "Computers & Accessories",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-09-19",
-   "price": 2.0,
-   "net_profit": 2.0,
-   "days": 24
   },
   {
    "item": "New Keurig K-Express Essentials Plus Coffee Maker",
@@ -679,15 +679,6 @@
    "days": 130
   },
   {
-   "item": "Dell OptiPlex 5070 i5 Desktop",
-   "category": "Computers & Accessories",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-11-10",
-   "price": 100.0,
-   "net_profit": 100.0,
-   "days": 7
-  },
-  {
    "item": "Dell OptiPlex 7000 i7 Desktop",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
@@ -697,12 +688,21 @@
    "days": 7
   },
   {
-   "item": "Dell Inspiron 16 5630 i7 Laptop (Unit 1 of 5)",
+   "item": "Dell OptiPlex 5070 i5 Desktop",
+   "category": "Computers & Accessories",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-11-10",
+   "price": 100.0,
+   "net_profit": 100.0,
+   "days": 7
+  },
+  {
+   "item": "HP LaserJet M209dw Printer",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
    "sold": "2026-11-12",
-   "price": 216.0,
-   "net_profit": 216.0,
+   "price": 31.0,
+   "net_profit": 31.0,
    "days": 9
   },
   {
@@ -715,12 +715,12 @@
    "days": 9
   },
   {
-   "item": "HP LaserJet M209dw Printer",
+   "item": "Dell Inspiron 16 5630 i7 Laptop (Unit 1 of 5)",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
    "sold": "2026-11-12",
-   "price": 31.0,
-   "net_profit": 31.0,
+   "price": 216.0,
+   "net_profit": 216.0,
    "days": 9
   },
   {
@@ -839,6 +839,15 @@
    "price": 200.0,
    "net_profit": 200.0,
    "days": 52
+  },
+  {
+   "item": "K18 Leave In",
+   "category": "Beauty & Fragrance",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-12-17",
+   "price": 65.0,
+   "net_profit": 65.0,
+   "days": 120
   }
  ],
  "inventory": [
@@ -854,34 +863,12 @@
    "is_stale": null
   },
   {
-   "item": "3 in 1 magnetic charger",
-   "category": "Phones & Accessories",
+   "item": "Kids Toys Games & Book Bundle UNO Sonic Hedgehog Plush",
+   "category": "Toys & Collectibles",
    "status": "Listed",
-   "asking": 50.0,
-   "potential_profit": 50.0,
-   "days": 209,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
-   "category": "Audio & Wearables",
-   "status": "Listed",
-   "asking": 120.0,
-   "potential_profit": 120.0,
-   "days": 209,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "Fjallraven Kanken Mini Backpack Olive Green",
-   "category": "Bags & Luggage",
-   "status": "Listed",
-   "asking": 40.0,
-   "potential_profit": 40.0,
-   "days": 209,
+   "asking": 35.0,
+   "potential_profit": 35.0,
+   "days": 210,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -892,40 +879,29 @@
    "status": "Listed",
    "asking": 150.0,
    "potential_profit": 150.0,
-   "days": 209,
+   "days": 210,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
   },
   {
-   "item": "ASICS Womens Running Shoes Gray Pink",
-   "category": "Clothing & Shoes",
+   "item": "3 in 1 magnetic charger",
+   "category": "Phones & Accessories",
    "status": "Listed",
-   "asking": 40.0,
-   "potential_profit": 40.0,
-   "days": 209,
+   "asking": 50.0,
+   "potential_profit": 50.0,
+   "days": 210,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
   },
   {
-   "item": "ASICS Gel Nimbus Mens Running Shoes Navy Size 7.5",
-   "category": "Clothing & Shoes",
+   "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
+   "category": "Audio & Wearables",
    "status": "Listed",
-   "asking": 45.0,
-   "potential_profit": 45.0,
-   "days": 209,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "Kids Toys Games & Book Bundle UNO Sonic Hedgehog Plush",
-   "category": "Toys & Collectibles",
-   "status": "Listed",
-   "asking": 35.0,
-   "potential_profit": 35.0,
-   "days": 209,
+   "asking": 120.0,
+   "potential_profit": 120.0,
+   "days": 210,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -936,7 +912,18 @@
    "status": "Listed",
    "asking": 10.0,
    "potential_profit": 10.0,
-   "days": 209,
+   "days": 210,
+   "aging": "90+ days",
+   "aging_order": 4,
+   "is_stale": true
+  },
+  {
+   "item": "Fjallraven Kanken Mini Backpack Olive Green",
+   "category": "Bags & Luggage",
+   "status": "Listed",
+   "asking": 40.0,
+   "potential_profit": 40.0,
+   "days": 210,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -947,7 +934,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 175,
+   "days": 176,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -958,29 +945,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 130,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "Marc Jacobs Perfume",
-   "category": "Beauty & Fragrance",
-   "status": "Listed",
-   "asking": 100.0,
-   "potential_profit": 100.0,
-   "days": 123,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "K18 Leave In",
-   "category": "Beauty & Fragrance",
-   "status": "Listed",
-   "asking": 50.0,
-   "potential_profit": 50.0,
-   "days": 123,
+   "days": 131,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -991,7 +956,18 @@
    "status": "Listed",
    "asking": 250.0,
    "potential_profit": 250.0,
-   "days": 123,
+   "days": 124,
+   "aging": "90+ days",
+   "aging_order": 4,
+   "is_stale": true
+  },
+  {
+   "item": "Marc Jacobs Perfume",
+   "category": "Beauty & Fragrance",
+   "status": "Listed",
+   "asking": 100.0,
+   "potential_profit": 100.0,
+   "days": 124,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1002,18 +978,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 116,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "Clarks Men's Shoes",
-   "category": "Clothing & Shoes",
-   "status": "Listed",
-   "asking": 25.0,
-   "potential_profit": 25.0,
-   "days": 97,
+   "days": 117,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1024,7 +989,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 97,
+   "days": 98,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1035,7 +1000,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 97,
+   "days": 98,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1046,7 +1011,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 97,
+   "days": 98,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1057,7 +1022,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 97,
+   "days": 98,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1068,7 +1033,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 97,
+   "days": 98,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1079,7 +1044,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 92,
+   "days": 93,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1090,87 +1055,10 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 67,
+   "days": 68,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 4 of 4)",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 80.0,
-   "potential_profit": 80.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "AOC Monitor with Cables",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 50.0,
-   "potential_profit": 50.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "Apple iPad mini (Unit 1 of 3)",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 80.0,
-   "potential_profit": 80.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "Apple iPad mini (Unit 2 of 3)",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 80.0,
-   "potential_profit": 80.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "Apple iPad mini (Unit 3 of 3)",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 80.0,
-   "potential_profit": 80.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "Samsung Galaxy Tablet (Unit 1 of 2)",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 75.0,
-   "potential_profit": 75.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "Halloween Costumes",
-   "category": "Clothing & Shoes",
-   "status": "Listed",
-   "asking": 50.0,
-   "potential_profit": 50.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
   },
   {
    "item": "Govee Outdoor Lights",
@@ -1178,7 +1066,7 @@
    "status": "Listed",
    "asking": 300.0,
    "potential_profit": 300.0,
-   "days": 47,
+   "days": 48,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1189,73 +1077,29 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 47,
+   "days": 48,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
   },
   {
-   "item": "Honda Car Radio",
-   "category": "Vehicles",
+   "item": "Halloween Costumes",
+   "category": "Clothing & Shoes",
    "status": "Listed",
-   "asking": 40.0,
-   "potential_profit": 40.0,
-   "days": 47,
+   "asking": 50.0,
+   "potential_profit": 50.0,
+   "days": 48,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
   },
   {
-   "item": "Samsung Galaxy Tablet (Unit 2 of 2)",
+   "item": "AOC Monitor with Cables",
    "category": "Computers & Accessories",
    "status": "Listed",
-   "asking": 75.0,
-   "potential_profit": 75.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 1 of 4)",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 80.0,
-   "potential_profit": 80.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 2 of 4)",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 80.0,
-   "potential_profit": 80.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 3 of 4)",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 80.0,
-   "potential_profit": 80.0,
-   "days": 47,
-   "aging": "31\u201360 days",
-   "aging_order": 2,
-   "is_stale": false
-  },
-  {
-   "item": "NETGEAR ProSAFE GS105 Gigabit Switch",
-   "category": "Computers & Accessories",
-   "status": "Listed",
-   "asking": 15.0,
-   "potential_profit": 15.0,
-   "days": 47,
+   "asking": 50.0,
+   "potential_profit": 50.0,
+   "days": 48,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1264,7 +1108,7 @@
  "category_items": [
   {
    "category": "Vehicles",
-   "items": 3,
+   "items": 2,
    "sold": 2
   },
   {
@@ -1274,12 +1118,12 @@
   },
   {
    "category": "Clothing & Shoes",
-   "items": 10,
+   "items": 7,
    "sold": 4
   },
   {
    "category": "Computers & Accessories",
-   "items": 36,
+   "items": 26,
    "sold": 24
   },
   {
@@ -1315,7 +1159,7 @@
   {
    "category": "Beauty & Fragrance",
    "items": 2,
-   "sold": 0
+   "sold": 1
   },
   {
    "category": "Accessories",
@@ -1371,36 +1215,36 @@
   {
    "question": "Days until it sells",
    "baseline": "overall median",
-   "baseline_score": 33.72,
+   "baseline_score": 28.93,
    "model": "Weibull model",
-   "model_score": 34.64,
+   "model_score": 31.57,
    "metric": "average error, days",
    "passes": false
   },
   {
    "question": "Sale price from category and name",
    "baseline": "global median",
-   "baseline_score": 63.82,
-   "model": "forest: category + name",
-   "model_score": 53.85,
+   "baseline_score": 63.85,
+   "model": "ridge: category + name",
+   "model_score": 53.29,
    "metric": "average error, dollars",
    "passes": true
   },
   {
    "question": "Sale price given asking price",
    "baseline": "asking x median ratio",
-   "baseline_score": 25.98,
+   "baseline_score": 26.63,
    "model": "ridge: asking + category",
-   "model_score": 22.08,
+   "model_score": 21.56,
    "metric": "average error, dollars",
    "passes": false
   },
   {
    "question": "Time to sell",
    "baseline": "shuffled labels",
-   "baseline_score": 0.51,
+   "baseline_score": 0.5,
    "model": "Cox model",
-   "model_score": 0.63,
+   "model_score": 0.64,
    "metric": "C-index, higher is better",
    "passes": true
   }
@@ -1408,7 +1252,7 @@
  "median_days": [
   {
    "category": "Computers & Accessories",
-   "median_days": 15.5
+   "median_days": 9.5
   },
   {
    "category": "Computer Parts",
@@ -1435,6 +1279,10 @@
    "median_days": 64.5
   },
   {
+   "category": "Clothing & Shoes",
+   "median_days": 68.5
+  },
+  {
    "category": "Audio & Wearables",
    "median_days": 84.5
   },
@@ -1445,308 +1293,188 @@
  ],
  "predictions": [
   {
-   "item": "Apple iPad Air 2 (Unit 2 of 4)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 47,
-   "chance": 0.52,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 3 of 4)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 47,
-   "chance": 0.52,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 4 of 4)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 47,
-   "chance": 0.52,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad mini (Unit 1 of 3)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 47,
-   "chance": 0.52,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad mini (Unit 2 of 3)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 47,
-   "chance": 0.52,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad mini (Unit 3 of 3)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 47,
-   "chance": 0.52,
-   "basis": "history"
-  },
-  {
-   "item": "Apple iPad Air 2 (Unit 1 of 4)",
-   "category": "Computers & Accessories",
-   "asking": 80.0,
-   "days": 47,
-   "chance": 0.52,
-   "basis": "history"
-  },
-  {
-   "item": "Samsung Galaxy Tablet (Unit 2 of 2)",
-   "category": "Computers & Accessories",
-   "asking": 75.0,
-   "days": 47,
-   "chance": 0.51,
-   "basis": "history"
-  },
-  {
-   "item": "Samsung Galaxy Tablet (Unit 1 of 2)",
-   "category": "Computers & Accessories",
-   "asking": 75.0,
-   "days": 47,
-   "chance": 0.51,
-   "basis": "history"
-  },
-  {
    "item": "AOC Monitor with Cables",
    "category": "Computers & Accessories",
    "asking": 50.0,
-   "days": 47,
-   "chance": 0.47,
+   "days": 48,
+   "chance": 0.64,
    "basis": "history"
   },
   {
    "item": "Apple Magic Keyboard",
    "category": "Computers & Accessories",
    "asking": 35.0,
-   "days": 46,
-   "chance": 0.44,
+   "days": 47,
+   "chance": 0.6,
+   "basis": "history"
+  },
+  {
+   "item": "NES Switch Joycons",
+   "category": "Video Games & Consoles",
+   "asking": 80.0,
+   "days": 98,
+   "chance": 0.45,
    "basis": "history"
   },
   {
    "item": "Govee Outdoor Lights",
    "category": "Home & Garden",
    "asking": 300.0,
-   "days": 47,
+   "days": 48,
    "chance": 0.43,
-   "basis": "history"
-  },
-  {
-   "item": "Mini Bike Pump",
-   "category": "Bikes & Cycling",
-   "asking": 50.0,
-   "days": 47,
-   "chance": 0.4,
-   "basis": "history"
-  },
-  {
-   "item": "NETGEAR ProSAFE GS105 Gigabit Switch",
-   "category": "Computers & Accessories",
-   "asking": 15.0,
-   "days": 47,
-   "chance": 0.38,
    "basis": "history"
   },
   {
    "item": "Ray-Ban Silver Metal Prescription Glasses",
    "category": "Accessories",
    "asking": 100.0,
-   "days": 130,
-   "chance": 0.35,
+   "days": 131,
+   "chance": 0.42,
    "basis": "extrapolated"
   },
   {
-   "item": "NES Switch Joycons",
-   "category": "Video Games & Consoles",
-   "asking": 80.0,
-   "days": 97,
-   "chance": 0.31,
+   "item": "Mini Bike Pump",
+   "category": "Bikes & Cycling",
+   "asking": 50.0,
+   "days": 48,
+   "chance": 0.39,
    "basis": "history"
   },
   {
    "item": "Marc Jacobs Perfume",
    "category": "Beauty & Fragrance",
    "asking": 100.0,
-   "days": 123,
-   "chance": 0.28,
+   "days": 124,
+   "chance": 0.32,
    "basis": "extrapolated"
   },
   {
-   "item": "Honda Car Radio",
-   "category": "Vehicles",
+   "item": "Small Table",
+   "category": "Furniture",
    "asking": 40.0,
-   "days": 47,
-   "chance": 0.28,
+   "days": 98,
+   "chance": 0.29,
+   "basis": "history"
+  },
+  {
+   "item": "Bicycle Tires",
+   "category": "Bikes & Cycling",
+   "asking": 50.0,
+   "days": 93,
+   "chance": 0.29,
    "basis": "history"
   },
   {
    "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
    "category": "Audio & Wearables",
    "asking": 120.0,
-   "days": 209,
-   "chance": 0.26,
+   "days": 210,
+   "chance": 0.28,
    "basis": "extrapolated"
+  },
+  {
+   "item": "Happy Face Jar",
+   "category": "Home & Garden",
+   "asking": 30.0,
+   "days": 98,
+   "chance": 0.27,
+   "basis": "history"
   },
   {
    "item": "Fjallraven Kanken Mini Backpack Olive Green",
    "category": "Bags & Luggage",
    "asking": 40.0,
-   "days": 209,
-   "chance": 0.24,
+   "days": 210,
+   "chance": 0.26,
    "basis": "extrapolated"
   },
   {
    "item": "Carhartt fanny pack",
    "category": "Bags & Luggage",
    "asking": 40.0,
-   "days": 175,
-   "chance": 0.24,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "K18 Leave In",
-   "category": "Beauty & Fragrance",
-   "asking": 50.0,
-   "days": 123,
-   "chance": 0.24,
+   "days": 176,
+   "chance": 0.26,
    "basis": "extrapolated"
   },
   {
    "item": "Kids Toys Games & Book Bundle UNO Sonic Hedgehog Plush",
    "category": "Toys & Collectibles",
    "asking": 35.0,
-   "days": 209,
-   "chance": 0.22,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
-   "category": "Sports & Fitness",
-   "asking": 30.0,
-   "days": 116,
-   "chance": 0.21,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "Bicycle Tires",
-   "category": "Bikes & Cycling",
-   "asking": 50.0,
-   "days": 92,
-   "chance": 0.21,
-   "basis": "history"
-  },
-  {
-   "item": "Small Table",
-   "category": "Furniture",
-   "asking": 40.0,
-   "days": 97,
-   "chance": 0.2,
-   "basis": "history"
-  },
-  {
-   "item": "Happy Face Jar",
-   "category": "Home & Garden",
-   "asking": 30.0,
-   "days": 97,
-   "chance": 0.17,
-   "basis": "history"
-  },
-  {
-   "item": "Halloween Costumes",
-   "category": "Clothing & Shoes",
-   "asking": 50.0,
-   "days": 47,
-   "chance": 0.17,
-   "basis": "history"
-  },
-  {
-   "item": "Appliance Testing Module",
-   "category": "Tools & Equipment",
-   "asking": 10.0,
-   "days": 209,
-   "chance": 0.16,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "Samsung S21 Ultra Phone",
-   "category": "Phones & Accessories",
-   "asking": 250.0,
-   "days": 123,
-   "chance": 0.16,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "New Android Phone",
-   "category": "Phones & Accessories",
-   "asking": 50.0,
-   "days": 67,
-   "chance": 0.15,
-   "basis": "history"
-  },
-  {
-   "item": "Unlocked iPhone 7 Plus",
-   "category": "Phones & Accessories",
-   "asking": 150.0,
-   "days": 209,
-   "chance": 0.14,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "ASICS Gel Nimbus Mens Running Shoes Navy Size 7.5",
-   "category": "Clothing & Shoes",
-   "asking": 45.0,
-   "days": 209,
-   "chance": 0.13,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "ASICS Womens Running Shoes Gray Pink",
-   "category": "Clothing & Shoes",
-   "asking": 40.0,
-   "days": 209,
-   "chance": 0.12,
+   "days": 210,
+   "chance": 0.25,
    "basis": "extrapolated"
   },
   {
    "item": "Clothes Lot",
    "category": "Clothing & Shoes",
    "asking": 100.0,
-   "days": 97,
-   "chance": 0.12,
+   "days": 98,
+   "chance": 0.25,
+   "basis": "history"
+  },
+  {
+   "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
+   "category": "Sports & Fitness",
+   "asking": 30.0,
+   "days": 117,
+   "chance": 0.24,
+   "basis": "extrapolated"
+  },
+  {
+   "item": "Halloween Costumes",
+   "category": "Clothing & Shoes",
+   "asking": 50.0,
+   "days": 48,
+   "chance": 0.23,
+   "basis": "history"
+  },
+  {
+   "item": "Goomba Hat",
+   "category": "Clothing & Shoes",
+   "asking": 40.0,
+   "days": 98,
+   "chance": 0.21,
+   "basis": "history"
+  },
+  {
+   "item": "Appliance Testing Module",
+   "category": "Tools & Equipment",
+   "asking": 10.0,
+   "days": 210,
+   "chance": 0.19,
+   "basis": "extrapolated"
+  },
+  {
+   "item": "Samsung S21 Ultra Phone",
+   "category": "Phones & Accessories",
+   "asking": 250.0,
+   "days": 124,
+   "chance": 0.17,
+   "basis": "extrapolated"
+  },
+  {
+   "item": "Unlocked iPhone 7 Plus",
+   "category": "Phones & Accessories",
+   "asking": 150.0,
+   "days": 210,
+   "chance": 0.15,
+   "basis": "extrapolated"
+  },
+  {
+   "item": "New Android Phone",
+   "category": "Phones & Accessories",
+   "asking": 50.0,
+   "days": 68,
+   "chance": 0.13,
    "basis": "history"
   },
   {
    "item": "3 in 1 magnetic charger",
    "category": "Phones & Accessories",
    "asking": 50.0,
-   "days": 209,
-   "chance": 0.1,
+   "days": 210,
+   "chance": 0.11,
    "basis": "extrapolated"
-  },
-  {
-   "item": "Goomba Hat",
-   "category": "Clothing & Shoes",
-   "asking": 40.0,
-   "days": 97,
-   "chance": 0.1,
-   "basis": "history"
-  },
-  {
-   "item": "Clarks Men's Shoes",
-   "category": "Clothing & Shoes",
-   "asking": 25.0,
-   "days": 97,
-   "chance": 0.09,
-   "basis": "history"
   }
  ]
 }
