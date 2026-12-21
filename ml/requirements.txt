@@ -1,11 +1,11 @@
 # Pinned to what runs on Data-Lab (Python 3.12).
-mlflow==3.14.0
-scikit-learn==1.7.2
+mlflow==3.18.2
+scikit-learn==1.10.0
 pandas==2.3.3
-numpy==2.5.4
+numpy==2.5.5
 scipy==1.18.1
 lifelines==0.30.3
-psycopg[binary]==3.3.7
+psycopg[binary]==3.3.10
 matplotlib==3.11.2
-boto3==1.43.123
+boto3==1.45.3
 skops==0.16.0
