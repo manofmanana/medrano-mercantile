@@ -1,7 +1,7 @@
 {
- "published": "2026-12-23T07:01+00:00",
- "refreshed": "2026-12-23T07:00:08.129037+00:00",
- "trained": "2026-12-23T07:01:03.887384+00:00",
+ "published": "2026-12-24T07:01+00:00",
+ "refreshed": "2026-12-24T07:00:08.609092+00:00",
+ "trained": "2026-12-24T07:01:04.832049+00:00",
  "sales": [
   {
    "item": "Retro IPod Speaker",
@@ -85,15 +85,6 @@
    "days": 90
   },
   {
-   "item": "Doc Martens Boots",
-   "category": "Clothing & Shoes",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-04-10",
-   "price": 100.0,
-   "net_profit": 100.0,
-   "days": 65
-  },
-  {
    "item": "Fender Backpack",
    "category": "Bags & Luggage",
    "platform": "Facebook Marketplace",
@@ -101,6 +92,15 @@
    "price": 20.0,
    "net_profit": 20.0,
    "days": 9
+  },
+  {
+   "item": "Doc Martens Boots",
+   "category": "Clothing & Shoes",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-04-10",
+   "price": 100.0,
+   "net_profit": 100.0,
+   "days": 65
   },
   {
    "item": "Beats Powerbeats Pro Gen 1",
@@ -121,21 +121,21 @@
    "days": 11
   },
   {
-   "item": "DDR4 Ram 4 GB",
-   "category": "Computer Parts",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-04-15",
-   "price": 10.0,
-   "net_profit": 10.0,
-   "days": 14
-  },
-  {
    "item": "Intel I5 CPU",
    "category": "Computer Parts",
    "platform": "Facebook Marketplace",
    "sold": "2026-04-15",
    "price": 40.0,
    "net_profit": 40.0,
+   "days": 14
+  },
+  {
+   "item": "DDR4 Ram 4 GB",
+   "category": "Computer Parts",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-04-15",
+   "price": 10.0,
+   "net_profit": 10.0,
    "days": 14
   },
   {
@@ -184,21 +184,21 @@
    "days": 27
   },
   {
-   "item": "256 GB SSD",
-   "category": "Computer Parts",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-05-03",
-   "price": 20.0,
-   "net_profit": 20.0,
-   "days": 32
-  },
-  {
    "item": "500 GB SSD",
    "category": "Computer Parts",
    "platform": "Facebook Marketplace",
    "sold": "2026-05-03",
    "price": 40.0,
    "net_profit": 40.0,
+   "days": 32
+  },
+  {
+   "item": "256 GB SSD",
+   "category": "Computer Parts",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-05-03",
+   "price": 20.0,
+   "net_profit": 20.0,
    "days": 32
   },
   {
@@ -229,15 +229,6 @@
    "days": 36
   },
   {
-   "item": "Honda Accord",
-   "category": "Vehicles",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-05-23",
-   "price": 600.0,
-   "net_profit": 600.0,
-   "days": 8
-  },
-  {
    "item": "Apple Mouse",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
@@ -245,6 +236,15 @@
    "price": 30.0,
    "net_profit": 30.0,
    "days": 52
+  },
+  {
+   "item": "Honda Accord",
+   "category": "Vehicles",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-05-23",
+   "price": 600.0,
+   "net_profit": 600.0,
+   "days": 8
   },
   {
    "item": "Wall Mirror",
@@ -265,15 +265,6 @@
    "days": 16
   },
   {
-   "item": "Luggage",
-   "category": "Bags & Luggage",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-05-30",
-   "price": 40.0,
-   "net_profit": 40.0,
-   "days": 15
-  },
-  {
    "item": "AMD 5500 GPU",
    "category": "Computer Parts",
    "platform": "Facebook Marketplace",
@@ -281,6 +272,15 @@
    "price": 80.0,
    "net_profit": 80.0,
    "days": 59
+  },
+  {
+   "item": "Luggage",
+   "category": "Bags & Luggage",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-05-30",
+   "price": 40.0,
+   "net_profit": 40.0,
+   "days": 15
   },
   {
    "item": "Kryptonite Bike Lock",
@@ -301,15 +301,6 @@
    "days": 24
   },
   {
-   "item": "Hammock Stand",
-   "category": "Furniture",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-06-08",
-   "price": 40.0,
-   "net_profit": 40.0,
-   "days": 127
-  },
-  {
    "item": "Treadmill",
    "category": "Sports & Fitness",
    "platform": "Facebook Marketplace",
@@ -317,6 +308,15 @@
    "price": 120.0,
    "net_profit": 48.0,
    "days": 9
+  },
+  {
+   "item": "Hammock Stand",
+   "category": "Furniture",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-06-08",
+   "price": 40.0,
+   "net_profit": 40.0,
+   "days": 127
   },
   {
    "item": "Adjustable Tripod with Phone Mount",
@@ -328,15 +328,6 @@
    "days": 23
   },
   {
-   "item": "Vintage Levis 505 Jeans Lot Mens Denim Bundle 38x32",
-   "category": "Clothing & Shoes",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-06-17",
-   "price": 60.0,
-   "net_profit": 60.0,
-   "days": 23
-  },
-  {
    "item": "Xbox Games Lot",
    "category": "Video Games & Consoles",
    "platform": "Facebook Marketplace",
@@ -344,6 +335,15 @@
    "price": 10.0,
    "net_profit": 10.0,
    "days": 0
+  },
+  {
+   "item": "Vintage Levis 505 Jeans Lot Mens Denim Bundle 38x32",
+   "category": "Clothing & Shoes",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-06-17",
+   "price": 60.0,
+   "net_profit": 60.0,
+   "days": 23
   },
   {
    "item": "belt",
@@ -418,21 +418,21 @@
    "days": 52
   },
   {
-   "item": "250 gb HDD",
-   "category": "Computer Parts",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-07-17",
-   "price": 10.0,
-   "net_profit": 10.0,
-   "days": 53
-  },
-  {
    "item": "1 TB HDD",
    "category": "Computer Parts",
    "platform": "Facebook Marketplace",
    "sold": "2026-07-17",
    "price": 20.0,
    "net_profit": 20.0,
+   "days": 53
+  },
+  {
+   "item": "250 gb HDD",
+   "category": "Computer Parts",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-07-17",
+   "price": 10.0,
+   "net_profit": 10.0,
    "days": 53
   },
   {
@@ -472,15 +472,6 @@
    "days": 68
   },
   {
-   "item": "Standing desk",
-   "category": "Furniture",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-08-07",
-   "price": 80.0,
-   "net_profit": 80.0,
-   "days": 25
-  },
-  {
    "item": "VIVO Single Monitor Desk Mount Monitor Arm",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
@@ -490,13 +481,13 @@
    "days": 74
   },
   {
-   "item": "Sony Speaker",
-   "category": "Audio & Wearables",
+   "item": "Standing desk",
+   "category": "Furniture",
    "platform": "Facebook Marketplace",
-   "sold": "2026-08-17",
-   "price": 25.0,
-   "net_profit": 25.0,
-   "days": 84
+   "sold": "2026-08-07",
+   "price": 80.0,
+   "net_profit": 80.0,
+   "days": 25
   },
   {
    "item": "I Love Lucy Collector Edition Barbie Episode 114",
@@ -505,6 +496,15 @@
    "sold": "2026-08-17",
    "price": 15.0,
    "net_profit": 15.0,
+   "days": 84
+  },
+  {
+   "item": "Sony Speaker",
+   "category": "Audio & Wearables",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-08-17",
+   "price": 25.0,
+   "net_profit": 25.0,
    "days": 84
   },
   {
@@ -562,15 +562,6 @@
    "days": 0
   },
   {
-   "item": "New mouse and keyboard",
-   "category": "Computers & Accessories",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-09-16",
-   "price": 5.0,
-   "net_profit": 5.0,
-   "days": 114
-  },
-  {
    "item": "Depop Lot Various",
    "category": "Clothing & Shoes",
    "platform": "Facebook Marketplace",
@@ -578,6 +569,15 @@
    "price": 110.0,
    "net_profit": 110.0,
    "days": null
+  },
+  {
+   "item": "New mouse and keyboard",
+   "category": "Computers & Accessories",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-09-16",
+   "price": 5.0,
+   "net_profit": 5.0,
+   "days": 114
   },
   {
    "item": "Bike Wheelset",
@@ -697,12 +697,30 @@
    "days": 7
   },
   {
-   "item": "HP LaserJet M209dw Printer",
+   "item": "Dell Inspiron 16 5630 i5 Laptop (Unit 5 of 5)",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
    "sold": "2026-11-12",
-   "price": 31.0,
-   "net_profit": 31.0,
+   "price": 170.0,
+   "net_profit": 170.0,
+   "days": 9
+  },
+  {
+   "item": "Dell Inspiron 16 5630 i5 Laptop (Unit 2 of 5)",
+   "category": "Computers & Accessories",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-11-12",
+   "price": 170.0,
+   "net_profit": 170.0,
+   "days": 9
+  },
+  {
+   "item": "Dell Inspiron 16 5630 i7 Laptop (Unit 3 of 5)",
+   "category": "Computers & Accessories",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-11-12",
+   "price": 216.0,
+   "net_profit": 216.0,
    "days": 9
   },
   {
@@ -712,6 +730,15 @@
    "sold": "2026-11-12",
    "price": 93.0,
    "net_profit": 93.0,
+   "days": 9
+  },
+  {
+   "item": "HP LaserJet M209dw Printer",
+   "category": "Computers & Accessories",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-11-12",
+   "price": 31.0,
+   "net_profit": 31.0,
    "days": 9
   },
   {
@@ -725,15 +752,6 @@
   },
   {
    "item": "Dell Inspiron 16 5630 i7 Laptop (Unit 2 of 5)",
-   "category": "Computers & Accessories",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-11-12",
-   "price": 216.0,
-   "net_profit": 216.0,
-   "days": 9
-  },
-  {
-   "item": "Dell Inspiron 16 5630 i7 Laptop (Unit 3 of 5)",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
    "sold": "2026-11-12",
@@ -770,24 +788,6 @@
   },
   {
    "item": "Dell Inspiron 16 5630 i5 Laptop (Unit 4 of 5)",
-   "category": "Computers & Accessories",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-11-12",
-   "price": 170.0,
-   "net_profit": 170.0,
-   "days": 9
-  },
-  {
-   "item": "Dell Inspiron 16 5630 i5 Laptop (Unit 5 of 5)",
-   "category": "Computers & Accessories",
-   "platform": "Facebook Marketplace",
-   "sold": "2026-11-12",
-   "price": 170.0,
-   "net_profit": 170.0,
-   "days": 9
-  },
-  {
-   "item": "Dell Inspiron 16 5630 i5 Laptop (Unit 2 of 5)",
    "category": "Computers & Accessories",
    "platform": "Facebook Marketplace",
    "sold": "2026-11-12",
@@ -848,6 +848,15 @@
    "price": 65.0,
    "net_profit": 65.0,
    "days": 120
+  },
+  {
+   "item": "Carhartt fanny pack",
+   "category": "Bags & Luggage",
+   "platform": "Facebook Marketplace",
+   "sold": "2026-12-23",
+   "price": 15.0,
+   "net_profit": 15.0,
+   "days": 178
   }
  ],
  "inventory": [
@@ -868,7 +877,7 @@
    "status": "Listed",
    "asking": 35.0,
    "potential_profit": 35.0,
-   "days": 212,
+   "days": 213,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -879,7 +888,7 @@
    "status": "Listed",
    "asking": 150.0,
    "potential_profit": 150.0,
-   "days": 212,
+   "days": 213,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -890,7 +899,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 212,
+   "days": 213,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -901,7 +910,7 @@
    "status": "Listed",
    "asking": 120.0,
    "potential_profit": 120.0,
-   "days": 212,
+   "days": 213,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -912,7 +921,7 @@
    "status": "Listed",
    "asking": 10.0,
    "potential_profit": 10.0,
-   "days": 212,
+   "days": 213,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -923,18 +932,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 212,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "Carhartt fanny pack",
-   "category": "Bags & Luggage",
-   "status": "Listed",
-   "asking": 40.0,
-   "potential_profit": 40.0,
-   "days": 178,
+   "days": 213,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -945,7 +943,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 133,
+   "days": 134,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -956,7 +954,7 @@
    "status": "Listed",
    "asking": 250.0,
    "potential_profit": 250.0,
-   "days": 126,
+   "days": 127,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -967,7 +965,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 126,
+   "days": 127,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -978,7 +976,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 119,
+   "days": 120,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -989,40 +987,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 100,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "NES Switch Joycons",
-   "category": "Video Games & Consoles",
-   "status": "Listed",
-   "asking": 80.0,
-   "potential_profit": 80.0,
-   "days": 100,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "Happy Face Jar",
-   "category": "Home & Garden",
-   "status": "Listed",
-   "asking": 30.0,
-   "potential_profit": 30.0,
-   "days": 100,
-   "aging": "90+ days",
-   "aging_order": 4,
-   "is_stale": true
-  },
-  {
-   "item": "Small Table",
-   "category": "Furniture",
-   "status": "Listed",
-   "asking": 40.0,
-   "potential_profit": 40.0,
-   "days": 100,
+   "days": 101,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1033,7 +998,40 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 100,
+   "days": 101,
+   "aging": "90+ days",
+   "aging_order": 4,
+   "is_stale": true
+  },
+  {
+   "item": "NES Switch Joycons",
+   "category": "Video Games & Consoles",
+   "status": "Listed",
+   "asking": 80.0,
+   "potential_profit": 80.0,
+   "days": 101,
+   "aging": "90+ days",
+   "aging_order": 4,
+   "is_stale": true
+  },
+  {
+   "item": "Happy Face Jar",
+   "category": "Home & Garden",
+   "status": "Listed",
+   "asking": 30.0,
+   "potential_profit": 30.0,
+   "days": 101,
+   "aging": "90+ days",
+   "aging_order": 4,
+   "is_stale": true
+  },
+  {
+   "item": "Small Table",
+   "category": "Furniture",
+   "status": "Listed",
+   "asking": 40.0,
+   "potential_profit": 40.0,
+   "days": 101,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1044,7 +1042,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 95,
+   "days": 96,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1055,7 +1053,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 70,
+   "days": 71,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1066,7 +1064,7 @@
    "status": "Listed",
    "asking": 300.0,
    "potential_profit": 300.0,
-   "days": 50,
+   "days": 51,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1077,7 +1075,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 50,
+   "days": 51,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1088,7 +1086,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 50,
+   "days": 51,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1099,7 +1097,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 50,
+   "days": 51,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1184,7 +1182,7 @@
   {
    "category": "Bags & Luggage",
    "items": 8,
-   "sold": 6
+   "sold": 7
   },
   {
    "category": "Computer Parts",
@@ -1215,27 +1213,27 @@
   {
    "question": "Days until it sells",
    "baseline": "overall median",
-   "baseline_score": 28.93,
+   "baseline_score": 30.08,
    "model": "Weibull model",
-   "model_score": 31.7,
+   "model_score": 32.34,
    "metric": "average error, days",
    "passes": false
   },
   {
    "question": "Sale price from category and name",
    "baseline": "global median",
-   "baseline_score": 63.85,
+   "baseline_score": 63.19,
    "model": "ridge: category + name",
-   "model_score": 53.29,
+   "model_score": 53.87,
    "metric": "average error, dollars",
    "passes": true
   },
   {
    "question": "Sale price given asking price",
    "baseline": "asking x median ratio",
-   "baseline_score": 26.63,
+   "baseline_score": 26.42,
    "model": "ridge: asking + category",
-   "model_score": 21.56,
+   "model_score": 21.57,
    "metric": "average error, dollars",
    "passes": false
   },
@@ -1296,7 +1294,7 @@
    "item": "AOC Monitor with Cables",
    "category": "Computers & Accessories",
    "asking": 50.0,
-   "days": 50,
+   "days": 51,
    "chance": 0.65,
    "basis": "history"
   },
@@ -1304,39 +1302,31 @@
    "item": "Apple Magic Keyboard",
    "category": "Computers & Accessories",
    "asking": 35.0,
-   "days": 49,
-   "chance": 0.61,
+   "days": 50,
+   "chance": 0.62,
    "basis": "history"
   },
   {
    "item": "NES Switch Joycons",
    "category": "Video Games & Consoles",
    "asking": 80.0,
-   "days": 100,
-   "chance": 0.51,
+   "days": 101,
+   "chance": 0.53,
    "basis": "history"
   },
   {
    "item": "Govee Outdoor Lights",
    "category": "Home & Garden",
    "asking": 300.0,
-   "days": 50,
+   "days": 51,
    "chance": 0.43,
    "basis": "history"
-  },
-  {
-   "item": "Ray-Ban Silver Metal Prescription Glasses",
-   "category": "Accessories",
-   "asking": 100.0,
-   "days": 133,
-   "chance": 0.41,
-   "basis": "extrapolated"
   },
   {
    "item": "Mini Bike Pump",
    "category": "Bikes & Cycling",
    "asking": 50.0,
-   "days": 50,
+   "days": 51,
    "chance": 0.39,
    "basis": "history"
   },
@@ -1344,23 +1334,31 @@
    "item": "Small Table",
    "category": "Furniture",
    "asking": 40.0,
-   "days": 100,
-   "chance": 0.34,
+   "days": 101,
+   "chance": 0.36,
+   "basis": "history"
+  },
+  {
+   "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
+   "category": "Sports & Fitness",
+   "asking": 30.0,
+   "days": 120,
+   "chance": 0.33,
+   "basis": "history"
+  },
+  {
+   "item": "Happy Face Jar",
+   "category": "Home & Garden",
+   "asking": 30.0,
+   "days": 101,
+   "chance": 0.32,
    "basis": "history"
   },
   {
    "item": "Marc Jacobs Perfume",
    "category": "Beauty & Fragrance",
    "asking": 100.0,
-   "days": 126,
-   "chance": 0.31,
-   "basis": "extrapolated"
-  },
-  {
-   "item": "Happy Face Jar",
-   "category": "Home & Garden",
-   "asking": 30.0,
-   "days": 100,
+   "days": 127,
    "chance": 0.31,
    "basis": "history"
   },
@@ -1368,39 +1366,39 @@
    "item": "Clothes Lot",
    "category": "Clothing & Shoes",
    "asking": 100.0,
-   "days": 100,
-   "chance": 0.3,
+   "days": 101,
+   "chance": 0.31,
    "basis": "history"
   },
   {
-   "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
-   "category": "Audio & Wearables",
-   "asking": 120.0,
-   "days": 212,
-   "chance": 0.28,
-   "basis": "extrapolated"
+   "item": "Bicycle Tires",
+   "category": "Bikes & Cycling",
+   "asking": 50.0,
+   "days": 96,
+   "chance": 0.31,
+   "basis": "history"
   },
   {
    "item": "Fjallraven Kanken Mini Backpack Olive Green",
    "category": "Bags & Luggage",
    "asking": 40.0,
-   "days": 212,
-   "chance": 0.26,
+   "days": 213,
+   "chance": 0.29,
    "basis": "extrapolated"
   },
   {
-   "item": "Carhartt fanny pack",
-   "category": "Bags & Luggage",
-   "asking": 40.0,
-   "days": 178,
-   "chance": 0.26,
+   "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
+   "category": "Audio & Wearables",
+   "asking": 120.0,
+   "days": 213,
+   "chance": 0.28,
    "basis": "extrapolated"
   },
   {
    "item": "Kids Toys Games & Book Bundle UNO Sonic Hedgehog Plush",
    "category": "Toys & Collectibles",
    "asking": 35.0,
-   "days": 212,
+   "days": 213,
    "chance": 0.25,
    "basis": "extrapolated"
   },
@@ -1408,31 +1406,15 @@
    "item": "Goomba Hat",
    "category": "Clothing & Shoes",
    "asking": 40.0,
-   "days": 100,
+   "days": 101,
    "chance": 0.25,
    "basis": "history"
-  },
-  {
-   "item": "Bicycle Tires",
-   "category": "Bikes & Cycling",
-   "asking": 50.0,
-   "days": 95,
-   "chance": 0.25,
-   "basis": "history"
-  },
-  {
-   "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
-   "category": "Sports & Fitness",
-   "asking": 30.0,
-   "days": 119,
-   "chance": 0.24,
-   "basis": "extrapolated"
   },
   {
    "item": "Halloween Costumes",
    "category": "Clothing & Shoes",
    "asking": 50.0,
-   "days": 50,
+   "days": 51,
    "chance": 0.23,
    "basis": "history"
   },
@@ -1440,31 +1422,39 @@
    "item": "Appliance Testing Module",
    "category": "Tools & Equipment",
    "asking": 10.0,
-   "days": 212,
+   "days": 213,
    "chance": 0.19,
    "basis": "extrapolated"
+  },
+  {
+   "item": "Ray-Ban Silver Metal Prescription Glasses",
+   "category": "Accessories",
+   "asking": 100.0,
+   "days": 134,
+   "chance": 0.17,
+   "basis": "history"
   },
   {
    "item": "Samsung S21 Ultra Phone",
    "category": "Phones & Accessories",
    "asking": 250.0,
-   "days": 126,
+   "days": 127,
    "chance": 0.17,
-   "basis": "extrapolated"
+   "basis": "history"
   },
   {
    "item": "Unlocked iPhone 7 Plus",
    "category": "Phones & Accessories",
    "asking": 150.0,
-   "days": 212,
-   "chance": 0.14,
+   "days": 213,
+   "chance": 0.15,
    "basis": "extrapolated"
   },
   {
    "item": "New Android Phone",
    "category": "Phones & Accessories",
    "asking": 50.0,
-   "days": 70,
+   "days": 71,
    "chance": 0.12,
    "basis": "history"
   },
@@ -1472,7 +1462,7 @@
    "item": "3 in 1 magnetic charger",
    "category": "Phones & Accessories",
    "asking": 50.0,
-   "days": 212,
+   "days": 213,
    "chance": 0.11,
    "basis": "extrapolated"
   }
