@@ -1,7 +1,7 @@
 {
- "published": "2026-12-30T07:01+00:00",
- "refreshed": "2026-12-30T07:00:08.134657+00:00",
- "trained": "2026-12-30T07:01:04.196041+00:00",
+ "published": "2026-12-31T07:01+00:00",
+ "refreshed": "2026-12-31T07:00:07.713475+00:00",
+ "trained": "2026-12-31T07:01:04.309827+00:00",
  "sales": [
   {
    "item": "Retro IPod Speaker",
@@ -886,7 +886,7 @@
    "status": "Listed",
    "asking": 35.0,
    "potential_profit": 35.0,
-   "days": 219,
+   "days": 220,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -897,7 +897,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 219,
+   "days": 220,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -908,7 +908,7 @@
    "status": "Listed",
    "asking": 120.0,
    "potential_profit": 120.0,
-   "days": 219,
+   "days": 220,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -919,7 +919,7 @@
    "status": "Listed",
    "asking": 150.0,
    "potential_profit": 150.0,
-   "days": 219,
+   "days": 220,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -930,7 +930,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 219,
+   "days": 220,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -941,7 +941,7 @@
    "status": "Listed",
    "asking": 10.0,
    "potential_profit": 10.0,
-   "days": 219,
+   "days": 220,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -952,7 +952,7 @@
    "status": "Listed",
    "asking": 250.0,
    "potential_profit": 250.0,
-   "days": 133,
+   "days": 134,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -963,7 +963,7 @@
    "status": "Listed",
    "asking": 100.0,
    "potential_profit": 100.0,
-   "days": 133,
+   "days": 134,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -974,7 +974,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 126,
+   "days": 127,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -985,7 +985,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 107,
+   "days": 108,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -996,7 +996,7 @@
    "status": "Listed",
    "asking": 80.0,
    "potential_profit": 80.0,
-   "days": 107,
+   "days": 108,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1007,7 +1007,7 @@
    "status": "Listed",
    "asking": 30.0,
    "potential_profit": 30.0,
-   "days": 107,
+   "days": 108,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1018,7 +1018,7 @@
    "status": "Listed",
    "asking": 40.0,
    "potential_profit": 40.0,
-   "days": 107,
+   "days": 108,
    "aging": "90+ days",
    "aging_order": 4,
    "is_stale": true
@@ -1029,7 +1029,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 77,
+   "days": 78,
    "aging": "61\u201390 days",
    "aging_order": 3,
    "is_stale": true
@@ -1040,7 +1040,7 @@
    "status": "Listed",
    "asking": 300.0,
    "potential_profit": 300.0,
-   "days": 57,
+   "days": 58,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1051,7 +1051,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 57,
+   "days": 58,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1062,7 +1062,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 57,
+   "days": 58,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1073,7 +1073,7 @@
    "status": "Listed",
    "asking": 50.0,
    "potential_profit": 50.0,
-   "days": 57,
+   "days": 58,
    "aging": "31\u201360 days",
    "aging_order": 2,
    "is_stale": false
@@ -1191,7 +1191,7 @@
    "baseline": "overall median",
    "baseline_score": 30.95,
    "model": "Weibull model",
-   "model_score": 33.2,
+   "model_score": 33.24,
    "metric": "average error, days",
    "passes": false
   },
@@ -1270,87 +1270,87 @@
    "item": "AOC Monitor with Cables",
    "category": "Computers & Accessories",
    "asking": 50.0,
-   "days": 57,
-   "chance": 0.73,
+   "days": 58,
+   "chance": 0.74,
    "basis": "history"
   },
   {
    "item": "Apple Magic Keyboard",
    "category": "Computers & Accessories",
    "asking": 35.0,
-   "days": 56,
-   "chance": 0.69,
+   "days": 57,
+   "chance": 0.7,
    "basis": "history"
   },
   {
    "item": "NES Switch Joycons",
    "category": "Video Games & Consoles",
    "asking": 80.0,
-   "days": 107,
-   "chance": 0.64,
+   "days": 108,
+   "chance": 0.65,
    "basis": "history"
   },
   {
    "item": "Mini Bike Pump",
    "category": "Bikes & Cycling",
    "asking": 50.0,
-   "days": 57,
-   "chance": 0.55,
+   "days": 58,
+   "chance": 0.56,
    "basis": "history"
   },
   {
    "item": "Govee Outdoor Lights",
    "category": "Home & Garden",
    "asking": 300.0,
-   "days": 57,
-   "chance": 0.51,
+   "days": 58,
+   "chance": 0.52,
    "basis": "history"
   },
   {
    "item": "Small Table",
    "category": "Furniture",
    "asking": 40.0,
-   "days": 107,
-   "chance": 0.45,
+   "days": 108,
+   "chance": 0.46,
    "basis": "history"
   },
   {
    "item": "Happy Face Jar",
    "category": "Home & Garden",
    "asking": 30.0,
-   "days": 107,
-   "chance": 0.39,
+   "days": 108,
+   "chance": 0.4,
    "basis": "history"
   },
   {
    "item": "Goomba Hat",
    "category": "Clothing & Shoes",
    "asking": 40.0,
-   "days": 107,
-   "chance": 0.38,
-   "basis": "history"
-  },
-  {
-   "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
-   "category": "Sports & Fitness",
-   "asking": 30.0,
-   "days": 126,
-   "chance": 0.35,
+   "days": 108,
+   "chance": 0.4,
    "basis": "history"
   },
   {
    "item": "Halloween Costumes",
    "category": "Clothing & Shoes",
    "asking": 50.0,
-   "days": 57,
+   "days": 58,
    "chance": 0.34,
+   "basis": "history"
+  },
+  {
+   "item": "La Sportiva Mythos Climbing Shoes \u2013 Orange/Grey",
+   "category": "Sports & Fitness",
+   "asking": 30.0,
+   "days": 127,
+   "chance": 0.3,
    "basis": "history"
   },
   {
    "item": "Fjallraven Kanken Mini Backpack Olive Green",
    "category": "Bags & Luggage",
    "asking": 40.0,
-   "days": 219,
+   "days": 220,
    "chance": 0.29,
    "basis": "extrapolated"
   },
@@ -1358,7 +1358,7 @@
    "item": "A1 Smart Glasses / Bluetooth Audio Glasses",
    "category": "Audio & Wearables",
    "asking": 120.0,
-   "days": 219,
+   "days": 220,
    "chance": 0.28,
    "basis": "extrapolated"
   },
@@ -1366,7 +1366,7 @@
    "item": "Kids Toys Games & Book Bundle UNO Sonic Hedgehog Plush",
    "category": "Toys & Collectibles",
    "asking": 35.0,
-   "days": 219,
+   "days": 220,
    "chance": 0.25,
    "basis": "extrapolated"
   },
@@ -1374,7 +1374,7 @@
    "item": "Marc Jacobs Perfume",
    "category": "Beauty & Fragrance",
    "asking": 100.0,
-   "days": 133,
+   "days": 134,
    "chance": 0.25,
    "basis": "history"
   },
@@ -1382,23 +1382,23 @@
    "item": "Appliance Testing Module",
    "category": "Tools & Equipment",
    "asking": 10.0,
-   "days": 219,
-   "chance": 0.19,
+   "days": 220,
+   "chance": 0.18,
    "basis": "extrapolated"
   },
   {
    "item": "Unlocked iPhone 7 Plus",
    "category": "Phones & Accessories",
    "asking": 150.0,
-   "days": 219,
-   "chance": 0.15,
+   "days": 220,
+   "chance": 0.14,
    "basis": "extrapolated"
   },
   {
    "item": "Samsung S21 Ultra Phone",
    "category": "Phones & Accessories",
    "asking": 250.0,
-   "days": 133,
+   "days": 134,
    "chance": 0.13,
    "basis": "history"
   },
@@ -1406,7 +1406,7 @@
    "item": "3 in 1 magnetic charger",
    "category": "Phones & Accessories",
    "asking": 50.0,
-   "days": 219,
+   "days": 220,
    "chance": 0.11,
    "basis": "extrapolated"
   },
@@ -1414,7 +1414,7 @@
    "item": "New Android Phone",
    "category": "Phones & Accessories",
    "asking": 50.0,
-   "days": 77,
+   "days": 78,
    "chance": 0.11,
    "basis": "history"
   }
